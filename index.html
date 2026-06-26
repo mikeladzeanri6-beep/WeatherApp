@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Weather App</h1>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            class="cityInput"
+            placeholder="Enter city..."
+        >
+
+       <select class="unitSelect">
+            <option  value="metric" class="metric">°C</option>
+            <option value="imperial" class="imperial">°F</option>
+            <option value="standard" class="standard">K</option>
+        </select> 
+
+        <button class="searchBtn">
+            Search
+        </button>
+
+    </div>
+
+    <div class="weather-card">
+
+        <h2 id="cityName">Tbilisi</h2>
+
+        <p id="country">Georgia</p>
+
+        <div class="temperature">
+
+            <span id="temp">22</span>
+
+            <span id="tempUnit">°C</span>
+
+        </div>
+
+        <p id="description">
+            Clear Sky
+        </p>
+
+        <div class="details">
+
+            <div class="detail">
+
+                <h4>Wind Speed</h4>
+
+                <p>
+
+                    <span id="windSpeed">4.5</span>
+
+                    m/s
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div> 
+        
+    
+
+</div>
+
+<div class="cloud-container">
+  <div class="cloud cloud-1"></div>
+  <div class="cloud cloud-2"></div>
+  <div class="cloud cloud-3"></div>
+</div>
+
+<div class="cloud-container">
+  <div class="cloud cloud-1"></div>
+  <div class="cloud cloud-2"></div>
+  <div class="cloud cloud-3"></div>
+</div>
+
+
+<div class="cloud-container">
+  <div class="cloud cloud-1"></div>
+  <div class="cloud cloud-2"></div>
+  <div class="cloud cloud-3"></div>
+</div>
+
+<div class="cloud-container">
+  <div class="cloud cloud-1"></div>
+  <div class="cloud cloud-2"></div>
+  <div class="cloud cloud-3"></div>
+</div>
+
+<div class="cloud-container">
+  <div class="cloud cloud-1"></div>
+  <div class="cloud cloud-2"></div>
+  <div class="cloud cloud-3"></div>
+</div>
+
+
+
+</body>
+</html>
